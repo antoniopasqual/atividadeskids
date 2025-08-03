@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades Kids - Transforme o Aprendizado do Seu Filho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6 0%, #ec4899 100%);
+        }
+        .gradient-bg-reverse {
+            background: linear-gradient(135deg, #ec4899 0%, #3b82f6 100%);
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+            }
+            70% {
+                transform: scale(1.05);
+                box-shadow: 0 0 0 10px rgba(239, 68, 68, 0);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+            }
+        }
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 50;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .timer {
+            font-family: 'Arial', sans-serif;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Floating Button -->
+    <div class="floating-btn">
+        <a href="#cta" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-6 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105">
+            🎯 QUERO MEU ATIVIDADES KIDS - R$ 19,90
+        </a>
+    </div>
+
+    <!-- Bloco 1: Headline -->
+    <section class="gradient-bg text-white py-16 md:py-24 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-6">
+                    "MEU FILHO SÓ QUER SABER DE CELULAR... E EU NÃO SEI MAIS O QUE FAZER!"
+                </h1>
+                <p class="text-xl mb-8">
+                    Se você está cansada de ver seu pequeno grudado na tela, ignorando brincadeiras e até mesmo você... Chegou a hora de mudar isso de forma simples, divertida e sem brigas!
+                </p>
+                <a href="#cta" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full text-lg inline-block transition duration-300 transform hover:scale-105">
+                    🎯 QUERO MEU ATIVIDADES KIDS AGORA
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1614854262318-831574f15f1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Criança sorrindo fazendo atividade com lápis de cor" class="rounded-lg shadow-2xl border-4 border-white">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 2: Subtítulo com Solução -->
+    <section class="bg-yellow-50 py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                ✨ A Solução Que Mais de 15.000 Mães Já Descobriram
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-700 mb-8">
+                Atividades que fazem seu filho <span class="font-bold text-blue-600">ESQUECER</span> o celular e <span class="font-bold text-pink-600">AMAR</span> aprender brincando!
+            </p>
+            <a href="#cta" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full text-lg inline-block transition duration-300 transform hover:scale-105 shadow-lg">
+                🎯 QUERO MEU ATIVIDADES KIDS AGORA
+            </a>
+            <p class="mt-4 text-gray-600 font-medium">
+                Apenas R$ 19,90 - Acesso Imediato
+            </p>
+        </div>
+    </section>
+
+    <!-- Bloco 3: Antes e Depois -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Transformação Garantida</h2>
+            
+            <div class="flex flex-col md:flex-row gap-6">
+                <!-- Antes -->
+                <div class="md:w-1/2 bg-gray-100 p-8 rounded-lg">
+                    <div class="text-center mb-6">
+                        <span class="bg-red-500 text-white px-4 py-2 rounded-full font-bold">ANTES</span>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                            <span>Seu filho hipnotizado pela tela</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                            <span>Você se sentindo culpada e impotente</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                            <span>Brigas constantes na hora de largar o celular</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                            <span>Preocupação com o desenvolvimento dele</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-red-500 mt-1 mr-3"></i>
+                            <span>Sensação de estar "perdendo" seu filhinho</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Seta -->
+                <div class="hidden md:flex items-center justify-center">
+                    <i class="fas fa-arrow-right text-4xl text-blue-500 animate-pulse"></i>
+                </div>
+                
+                <!-- Depois -->
+                <div class="md:w-1/2 bg-gradient-to-br from-blue-50 to-pink-50 p-8 rounded-lg">
+                    <div class="text-center mb-6">
+                        <span class="bg-green-500 text-white px-4 py-2 rounded-full font-bold">DEPOIS</span>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Seu filho animado pedindo "mais uma atividade!"</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Você orgulhosa vendo ele aprender e crescer</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Momentos de conexão e diversão juntos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Desenvolvimento da escrita, leitura e criatividade</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>A certeza de que está sendo uma mãe incrível</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 4: Storytelling da Ana -->
+    <section class="py-16 px-4 bg-blue-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Mãe e filho brincando" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 md:w-2/3">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-pink-500 text-white p-2 rounded-full mr-4">
+                                <i class="fas fa-heart text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold">A História da Ana Que Mudou Tudo...</h3>
+                        </div>
+                        <blockquote class="text-gray-700 italic mb-6">
+                            "Oi, meu nome é Ana e eu estava desesperada... Meu filho Enzo, de 5 anos, passava HORAS no celular. Eu me sentia a pior mãe do mundo! Tentava tirar o aparelho dele, mas eram gritos, birras e eu sempre cedia... Até que uma amiga me mostrou essas atividades. No primeiro dia, o Enzo ficou 2 HORAS fazendo as atividades e nem lembrou do celular! Hoje, 3 meses depois, ele me pede para fazer 'tarefas divertidas' todos os dias. Está escrevendo melhor na escola, mais criativo, e o melhor: estamos mais conectados do que nunca! Se você está passando pelo que eu passei, por favor, não desista. Seu filho merece essa oportunidade de brilhar!"
+                        </blockquote>
+                        <div class="text-right">
+                            <p class="font-bold">- Ana Silva, mãe do Enzo (5 anos)</p>
+                        </div>
+                        <div class="mt-8 text-center">
+                            <a href="#cta" class="bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 px-6 rounded-full inline-block transition duration-300">
+                                🎯 QUERO TRANSFORMAR MEU FILHO TAMBÉM
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 5: Depoimentos Reais -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">💬 O Que Outras Mães Estão Falando:</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Depoimento 1 -->
+                <div class="bg-blue-50 p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Em 1 semana minha filha já estava escrevendo o nome sozinha! Ela ama as atividades e eu amo ver o progresso dela. Melhor investimento!"
+                    </p>
+                    <p class="font-bold text-blue-600">Carla - SP</p>
+                </div>
+                
+                <!-- Depoimento 2 -->
+                <div class="bg-pink-50 p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Acabaram as brigas por causa do celular! Agora meu filho de 6 anos prefere as atividades. A coordenação motora dele melhorou muito!"
+                    </p>
+                    <p class="font-bold text-pink-600">Fernanda - RJ</p>
+                </div>
+                
+                <!-- Depoimento 3 -->
+                <div class="bg-green-50 p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Não acreditava que por R$ 19,90 teria tanta coisa! São mais de 100 atividades e meu filho já fez quase todas. Recomendo demais!"
+                    </p>
+                    <p class="font-bold text-green-600">Juliana - MG</p>
+                </div>
+                
+                <!-- Depoimento 4 -->
+                <div class="bg-purple-50 p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Sou professora e posso afirmar: essas atividades são pedagogicamente perfeitas! Minha filha desenvolveu a leitura super rápido!"
+                    </p>
+                    <p class="font-bold text-purple-600">Patricia - RS</p>
+                </div>
+                
+                <!-- Depoimento 5 -->
+                <div class="bg-yellow-50 p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Finalmente algo que funciona! Meu filho está mais concentrado, criativo e feliz. E eu me sinto uma mãe melhor!"
+                    </p>
+                    <p class="font-bold text-yellow-600">Roberta - BA</p>
+                </div>
+                
+                <!-- Depoimento 6 -->
+                <div class="bg-red-50 p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                        <i class="fas fa-star text-yellow-500"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Meu filho que odiava escrever agora pede para fazer as atividades! Em 2 semanas já reconhece todas as letras. Incrível!"
+                    </p>
+                    <p class="font-bold text-red-600">Mariana - PR</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 6: Benefícios Visuais -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">🌟 Por Que Seu Filho Vai AMAR o Atividades Kids:</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefício 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-blue-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-book text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Desenvolvimento da Leitura</h3>
+                    <p class="text-gray-700">
+                        Atividades lúdicas que fazem seu filho amar ler naturalmente
+                    </p>
+                </div>
+                
+                <!-- Benefício 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-pencil-alt text-green-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Escrita Divertida</h3>
+                    <p class="text-gray-700">
+                        Treino da coordenação motora sem parecer "obrigação"
+                    </p>
+                </div>
+                
+                <!-- Benefício 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-purple-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-brain text-purple-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Raciocínio Lógico</h3>
+                    <p class="text-gray-700">
+                        Jogos que desenvolvem o pensamento crítico brincando
+                    </p>
+                </div>
+                
+                <!-- Benefício 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-pink-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-palette text-pink-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Criatividade Explosiva</h3>
+                    <p class="text-gray-700">
+                        Atividades que liberam toda a imaginação do seu pequeno
+                    </p>
+                </div>
+                
+                <!-- Benefício 5 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-red-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Conexão Familiar</h3>
+                    <p class="text-gray-700">
+                        Momentos especiais entre vocês, longe das telas
+                    </p>
+                </div>
+                
+                <!-- Benefício 6 -->
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="bg-yellow-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-mobile-alt text-yellow-500 text-2xl"></i>
+                        <i class="fas fa-ban text-red-500 text-xl absolute"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Adeus Dependência Digital</h3>
+                    <p class="text-gray-700">
+                        Seu filho vai PREFERIR as atividades ao celular
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 7: Explicação do Produto -->
+    <section class="py-16 px-4 bg-blue-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">📦 O Que Você Recebe no Atividades Kids:</h2>
+            
+            <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 p-8">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-600">✅ MAIS DE 100 ATIVIDADES PRONTAS PARA IMPRIMIR</h3>
+                        
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span class="font-medium">Atividades de Alfabetização (25 atividades)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span class="font-medium">Jogos de Coordenação Motora (20 atividades)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span class="font-medium">Desafios de Raciocínio Lógico (15 atividades)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span class="font-medium">Atividades de Matemática Lúdica (20 atividades)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span class="font-medium">Exercícios de Concentração (10 atividades)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                                <span class="font-medium">Atividades Criativas e Artísticas (15 atividades)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="md:w-1/2 bg-blue-100 p-8">
+                        <h3 class="text-2xl font-bold mb-6 text-blue-600">🖨️ FORMATO SIMPLES:</h3>
+                        
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <i class="fas fa-file-pdf text-red-500 mt-1 mr-3"></i>
+                                <span>Arquivo PDF de alta qualidade</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-print text-blue-500 mt-1 mr-3"></i>
+                                <span>Pronto para imprimir em casa</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-sort-numeric-up text-purple-500 mt-1 mr-3"></i>
+                                <span>Atividades organizadas por idade e dificuldade</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-list-ol text-green-500 mt-1 mr-3"></i>
+                                <span>Instruções claras para você orientar seu filho</span>
+                            </li>
+                        </ul>
+                        
+                        <h3 class="text-2xl font-bold mb-6 text-blue-600">⚡ ACESSO IMEDIATO:</h3>
+                        
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-download text-orange-500 mt-1 mr-3"></i>
+                                <span>Download instantâneo após a compra</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-print text-blue-500 mt-1 mr-3"></i>
+                                <span>Funciona em qualquer impressora</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-redo text-purple-500 mt-1 mr-3"></i>
+                                <span>Pode imprimir quantas vezes quiser</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-600 p-6 text-center">
+                    <a href="#cta" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full text-lg inline-block transition duration-300 transform hover:scale-105 shadow-lg">
+                        🎯 SIM! QUERO ACESSO AGORA POR APENAS R$ 19,90
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 8: Bônus Especiais -->
+    <section class="py-16 px-4 bg-gradient-to-b from-yellow-100 to-yellow-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">🎁 BÔNUS EXCLUSIVOS (Só Por Hoje!)</h2>
+                <div class="w-24 h-1 bg-yellow-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Bônus 1 -->
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden transform transition duration-500 hover:scale-105">
+                    <div class="bg-yellow-500 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold">🏆 BÔNUS #1: 30 Histórias Infantis Ilustradas</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4">
+                            Histórias educativas que estimulam a imaginação e o amor pela leitura
+                        </p>
+                        <p class="text-lg font-bold text-yellow-600">
+                            Valor: R$ 29,90 - <span class="text-green-600">GRÁTIS HOJE!</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Bônus 2 -->
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden transform transition duration-500 hover:scale-105">
+                    <div class="bg-yellow-500 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold">🏆 BÔNUS #2: Guia "Como Tirar Seu Filho do Celular Sem Brigas"</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4">
+                            Estratégias práticas e amorosas para reduzir o tempo de tela
+                        </p>
+                        <p class="text-lg font-bold text-yellow-600">
+                            Valor: R$ 19,90 - <span class="text-green-600">GRÁTIS HOJE!</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Bônus 3 -->
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden transform transition duration-500 hover:scale-105">
+                    <div class="bg-yellow-500 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold">🏆 BÔNUS #3: 20 Atividades para Dias de Chuva</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-700 mb-4">
+                            Brincadeiras especiais para entreter e educar em casa
+                        </p>
+                        <p class="text-lg font-bold text-yellow-600">
+                            Valor: R$ 15,90 - <span class="text-green-600">GRÁTIS HOJE!</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-xl p-6 max-w-2xl mx-auto text-center">
+                <p class="text-xl font-bold mb-4">
+                    <span class="line-through text-gray-500">💰 VALOR TOTAL: R$ 85,60</span>
+                </p>
+                <p class="text-3xl font-bold text-red-600">
+                    🔥 SEU INVESTIMENTO HOJE: APENAS R$ 19,90
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 9: Garantia -->
+    <section class="py-16 px-4 bg-green-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-green-100 flex items-center justify-center p-6">
+                        <div class="text-center">
+                            <i class="fas fa-shield-alt text-6xl text-green-600 mb-4"></i>
+                            <h3 class="text-2xl font-bold text-green-800">GARANTIA INCONDICIONAL</h3>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-8">
+                        <h2 class="text-2xl font-bold mb-4">🛡️ GARANTIA INCONDICIONAL DE 7 DIAS</h2>
+                        <h3 class="text-xl font-bold text-green-600 mb-4">✅ RISCO ZERO PARA VOCÊ!</h3>
+                        <p class="text-gray-700 mb-6">
+                            Se por qualquer motivo você não ficar 100% satisfeita, devolvemos TODO o seu dinheiro sem perguntas. Isso mesmo! Você tem 7 dias inteiros para testar as atividades com seu filho. Se não funcionar, é só pedir reembolso total. Assumimos TODO o risco porque temos certeza absoluta de que você e seu filho vão AMAR!
+                        </p>
+                        <p class="font-bold mb-4">
+                            📞 Suporte 24h pelo WhatsApp
+                        </p>
+                        <a href="#cta" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full inline-block transition duration-300 shadow-lg">
+                            🎯 COMPRAR SEM RISCO - GARANTIA TOTAL
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 10: FAQ -->
+    <section class="py-16 px-4 bg-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">❓ Perguntas Frequentes:</h2>
+            
+            <div class="space-y-6">
+                <!-- Pergunta 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">Q</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Meu filho de 4 anos consegue fazer as atividades?</h3>
+                    </div>
+                    <div class="flex mt-4">
+                        <div class="bg-green-100 text-green-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">A</span>
+                        </div>
+                        <p>
+                            <span class="font-bold">SIM!</span> As atividades são pensadas para crianças de 4 a 7 anos, com diferentes níveis de dificuldade. Você pode começar pelas mais simples e evoluir.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">Q</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Preciso ficar do lado dele fazendo?</h3>
+                    </div>
+                    <div class="flex mt-4">
+                        <div class="bg-green-100 text-green-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">A</span>
+                        </div>
+                        <p>
+                            No início sim, para orientar. Mas logo ele ficará independente e você terá seu tempo livre enquanto ele aprende!
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">Q</span>
+                        </div>
+                        <h3 class="text-xl font-bold">E se não tiver impressora?</h3>
+                    </div>
+                    <div class="flex mt-4">
+                        <div class="bg-green-100 text-green-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">A</span>
+                        </div>
+                        <p>
+                            Você pode imprimir numa gráfica rápida ou lan house. O custo é baixíssimo e vale muito a pena!
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">Q</span>
+                        </div>
+                        <h3 class="text-xl font-bold">Funciona mesmo para tirar do celular?</h3>
+                    </div>
+                    <div class="flex mt-4">
+                        <div class="bg-green-100 text-green-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">A</span>
+                        </div>
+                        <p>
+                            <span class="font-bold">Mais de 15.000 mães já comprovaram!</span> A chave é oferecer algo MAIS interessante que a tela, e essas atividades são!
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 5 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">Q</span>
+                        </div>
+                        <h3 class="text-xl font-bold">É só imprimir uma vez?</h3>
+                    </div>
+                    <div class="flex mt-4">
+                        <div class="bg-green-100 text-green-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">A</span>
+                        </div>
+                        <p>
+                            Não! Você pode imprimir quantas vezes quiser, usar com outros filhos, emprestar para amigas...
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 6 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 text-blue-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">Q</span>
+                        </div>
+                        <h3 class="text-xl font-bold">E se eu não gostar?</h3>
+                    </div>
+                    <div class="flex mt-4">
+                        <div class="bg-green-100 text-green-800 rounded-full w-8 h-8 flex items-center justify-center mr-4">
+                            <span class="font-bold">A</span>
+                        </div>
+                        <p>
+                            Impossível não gostar, mas se acontecer, devolvemos 100% do dinheiro em até 7 dias!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 11: Resumo Visual -->
+    <section class="py-16 px-4 bg-blue-900 text-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">✅ RESUMO: O QUE VOCÊ LEVA HOJE</h2>
+            
+            <ul class="space-y-4 mb-10">
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">Mais de 100 Atividades Pedagógicas Prontas</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">Alfabetização + Coordenação Motora + Raciocínio Lógico</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">Seu filho longe das telas, aprendendo com diversão</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">BÔNUS: 30 Histórias Infantis (Grátis!)</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">BÔNUS: Guia Anti-Celular (Grátis!)</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">BÔNUS: 20 Atividades Dias de Chuva (Grátis!)</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">Garantia Total de 7 Dias</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">Acesso Imediato - Download Instantâneo</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-check-circle text-green-400 text-2xl mr-4"></i>
+                    <span class="text-xl">Suporte 24h pelo WhatsApp</span>
+                </li>
+            </ul>
+            
+            <div class="text-center">
+                <p class="text-3xl font-bold mb-6">
+                    💝 TUDO ISSO POR APENAS R$ 19,90
+                </p>
+                <a href="#cta" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-full text-lg inline-block transition duration-300 transform hover:scale-105 shadow-lg">
+                    🎯 QUERO MEU ATIVIDADES KIDS AGORA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 12: Urgência e Escassez -->
+    <section class="py-16 px-4 bg-red-600 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">⏰ ATENÇÃO: OFERTA LIMITADA!</h2>
+            <p class="text-xl mb-8">
+                🚨 Os bônus gratuitos saem do ar em:
+            </p>
+            
+            <div class="bg-white text-red-600 rounded-lg py-4 px-6 max-w-md mx-auto mb-8">
+                <div id="timer" class="text-4xl font-bold timer">
+                    03:59:59
+                </div>
+            </div>
+            
+            <p class="text-xl mb-4">
+                📊 Já foram mais de 847 downloads só hoje!
+            </p>
+            <p class="text-xl mb-8">
+                ⚡ Restam apenas 153 vagas com desconto!
+            </p>
+            <p class="text-lg mb-8">
+                Depois da meia-noite, o preço volta para R$ 47,90 e os bônus não estarão mais disponíveis. Não perca essa oportunidade de transformar a relação do seu filho com o aprendizado!
+            </p>
+            
+            <a href="#cta" class="bg-white hover:bg-gray-100 text-red-600 font-bold py-4 px-8 rounded-full text-lg inline-block transition duration-300 transform hover:scale-105 shadow-lg">
+                🎯 GARANTIR MEU ACESSO COM DESCONTO
+            </a>
+        </div>
+    </section>
+
+    <!-- Bloco 13: Call to Action Final -->
+    <section id="cta" class="gradient-bg-reverse py-16 px-4 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">🎯 SUA ÚLTIMA CHANCE!</h2>
+            <p class="text-xl mb-8">
+                Imagina seu filho:
+            </p>
+            
+            <ul class="grid md:grid-cols-2 gap-6 mb-12 text-left">
+                <li class="flex items-start">
+                    <i class="fas fa-star text-yellow-300 mt-1 mr-3"></i>
+                    <span class="text-xl">✨ Animado para aprender todos os dias</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-star text-yellow-300 mt-1 mr-3"></i>
+                    <span class="text-xl">✨ Desenvolvendo habilidades incríveis</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-star text-yellow-300 mt-1 mr-3"></i>
+                    <span class="text-xl">✨ Longe das telas, conectado com você</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fas fa-star text-yellow-300 mt-1 mr-3"></i>
+                    <span class="text-xl">✨ Mais criativo, inteligente e feliz</span>
+                </li>
+            </ul>
+            
+            <p class="text-2xl mb-8">
+                Tudo isso pode começar HOJE! Por apenas R$ 19,90 <br>
+                <span class="text-sm">(Parcelado em até 12x de R$ 1,99 no cartão)</span>
+            </p>
+            
+            <a href="#" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-5 px-10 rounded-full text-xl inline-block transition duration-300 transform hover:scale-105 shadow-lg pulse">
+                🎯 SIM! QUERO MEU ATIVIDADES KIDS AGORA
+            </a>
+            
+            <div class="mt-8 grid md:grid-cols-3 gap-4 text-sm">
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-lock mr-2"></i>
+                    <span>Compra 100% Segura</span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-shield-alt mr-2"></i>
+                    <span>Garantia de 7 Dias</span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-bolt mr-2"></i>
+                    <span>Acesso Instantâneo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 14: Pós-compra Social Proof -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-8">
+                <p class="text-xl font-bold mb-2">🏆 Mais de 15.000 famílias já transformaram seus filhos!</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-lock text-3xl text-blue-600 mb-4"></i>
+                    <p class="font-bold">🔐 Site 100% Seguro</p>
+                    <p class="text-sm">SSL Certificado</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-key text-3xl text-green-600 mb-4"></i>
+                    <p class="font-bold">Pagamento Criptografado</p>
+                    <p class="text-sm">Seus dados protegidos</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-credit-card text-3xl text-purple-600 mb-4"></i>
+                    <p class="font-bold">💳 Formas de Pagamento:</p>
+                    <p class="text-sm">PIX | Cartão de Crédito | Boleto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bloco 15: Contato e Garantias -->
+    <section class="py-16 px-4 bg-blue-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h3 class="text-2xl font-bold mb-4">📱 Dúvidas? Fale conosco!</h3>
+                <p class="text-lg mb-2">
+                    WhatsApp: <span class="font-bold">(11) 99999-9999</span>
+                </p>
+                <p class="text-lg mb-8">
+                    Email: <span class="font-bold">contato@atividadeskids.com.br</span>
+                </p>
+                <p class="text-sm">
+                    🏢 Empresa Registrada CNPJ: XX.XXX.XXX/0001-XX <br>
+                    Todos os direitos garantidos pelo Código do Consumidor
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Timer countdown
+        function startTimer(duration, display) {
+            let timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = parseInt(timer / 3600, 10);
+                minutes = parseInt((timer % 3600) / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = hours + ":" + minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+
+        window.onload = function () {
+            const fiveHours = 4 * 60 * 60,
+                display = document.querySelector('#timer');
+            startTimer(fiveHours, display);
+        };
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
